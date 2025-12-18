@@ -1,0 +1,2 @@
+at backend folder - node .\server.js
+in second terminal - ollama serve

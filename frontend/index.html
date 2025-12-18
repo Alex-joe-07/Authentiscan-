@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AuthentiScan AI | Trust Guard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <h1 class="neon-text">AUTHENTISCAN <span class="cyan-glow">AI</span></h1>
+            <p class="subtitle">Local Cybersecurity Intelligence</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="urlInput" placeholder="Enter URL (e.g., https://google.com)">
+            <button id="scanBtn" onclick="checkSite()">INITIATE SCAN</button>
+        </div>
+
+        <div id="loader" class="hidden">
+            <div class="radar"></div>
+            <p>Analyzing Security Signals...</p>
+        </div>
+
+        <div id="results" class="hidden">
+            <div class="main-result">
+                <div id="scoreLabel">TRUST SCORE</div>
+                <div id="scoreValue">0</div>
+                <div id="statusBadge">PENDING</div>
+            </div>
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <label>Domain Age</label>
+                    <span id="domainAge">--</span>
+                </div>
+                <div class="info-item full">
+                    <label>AI Analysis Verdict</label>
+                    <p id="aiReason">Waiting for data...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
